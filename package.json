@@ -15,7 +15,7 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.3",
     "tsx": "^4.23.16",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "name": "flora-atolye",
   "version": "1.0.0",
